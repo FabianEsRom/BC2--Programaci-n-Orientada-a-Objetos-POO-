@@ -8,7 +8,7 @@ public class MainConfiguracion {
             try {
                 int p = Configuracion.leerPuerto(texto);
                 System.out.println("Texto '" + texto + "' -> Puerto: " + p);
-            } catch (ConfiguracionException e) {
+            } catch (ConfiguracionExcepcion e) {
                 System.out.println("Error con '" + texto + "': " + e.getMessage());
                 if (e.getCause() != null) {
                     System.out.println("   Causa original: " + e.getCause() + " | Tipo: " + e.getCause().getClass().getSimpleName());
