@@ -1,7 +1,7 @@
 package Ejercicio23;
 
-public class OperacionNoValidaException extends Exception {
-    public OperacionNoValidaException(String mensaje) {
+public class OperacionNoValidaExcepcion extends Exception {
+    public OperacionNoValidaExcepcion(String mensaje) {
         super(mensaje);
     }
 }
