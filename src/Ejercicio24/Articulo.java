@@ -11,7 +11,7 @@ public class Articulo {
 
     public void actualizarPrecio(double nuevoPrecio) {
         if (nuevoPrecio < 0) {
-            throw new PrecioInvalidoException("El precio no puede ser negativo: " + nuevoPrecio);
+            throw new PrecioInvalidoExcepcion("El precio no puede ser negativo: " + nuevoPrecio);
         }
         this.precio = nuevoPrecio;
     }
