@@ -12,14 +12,14 @@ public class TestCalculadora {
 
             // Prueba operación inválida
             calc.calcular(10, 5, "potencia");
-        } catch (OperacionNoValidaException e) {
+        } catch (OperacionNoValidaExcepcion e) {
             System.out.println("Error de operación: " + e.getMessage());
         }
 
         try {
             // Prueba división por cero
             calc.calcular(10, 0, "division");
-        } catch (OperacionNoValidaException | ArithmeticException e) {
+        } catch (OperacionNoValidaExcepcion | ArithmeticException e) {
             System.out.println("Error matemático: " + e.getMessage());
         }
 
