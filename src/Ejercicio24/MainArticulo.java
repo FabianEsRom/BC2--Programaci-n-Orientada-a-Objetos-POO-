@@ -12,7 +12,7 @@ public class MainArticulo {
 
         try {
             art.actualizarPrecio(-10.0);
-        } catch (PrecioInvalidoException e) {
+        } catch (PrecioInvalidoExcepcion e) {
             System.out.println("Excepción capturada: " + e.getMessage());
         }
 
