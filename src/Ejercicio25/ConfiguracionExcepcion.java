@@ -1,11 +1,11 @@
 package Ejercicio25;
 
-public class ConfiguracionException extends Exception {
-    public ConfiguracionException(String mensaje) {
+public class ConfiguracionExcepcion extends Exception {
+    public ConfiguracionExcepcion(String mensaje) {
         super(mensaje);
     }
 
-    public ConfiguracionException(String mensaje, Throwable causa) {
+    public ConfiguracionExcepcion(String mensaje, Throwable causa) {
         super(mensaje, causa);
     }
 }
