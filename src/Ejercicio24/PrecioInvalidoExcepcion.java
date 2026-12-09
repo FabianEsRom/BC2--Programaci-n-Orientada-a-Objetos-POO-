@@ -1,7 +1,7 @@
 package Ejercicio24;
 
-public class PrecioInvalidoException extends RuntimeException {
-    public PrecioInvalidoException(String mensaje) {
+public class PrecioInvalidoExcepcion extends RuntimeException {
+    public PrecioInvalidoExcepcion(String mensaje) {
         super(mensaje);
     }
 }
